@@ -1,0 +1,12 @@
+{"question": "Can a newly launched service read old events from the start?", "doc": "kafka", "evidence": "replay the full history"}
+{"question": "Where is ordering guaranteed and what key should I use?", "doc": "kafka", "evidence": "account id"}
+{"question": "What happens to a message after the worker confirms it?", "doc": "rabbitmq", "evidence": "the message is gone"}
+{"question": "Where do messages end up when they keep failing?", "doc": "rabbitmq", "evidence": "dead-letter queues"}
+{"question": "How can users see where an answer came from?", "doc": "rag", "evidence": "citations"}
+{"question": "How should I measure search quality before blaming the LLM?", "doc": "rag", "evidence": "mean reciprocal rank"}
+{"question": "Is extra training a good way to keep changing facts current?", "doc": "fine-tuning", "evidence": "poor way to teach facts"}
+{"question": "What do I need before training on my own examples?", "doc": "fine-tuning", "evidence": "held-out test set"}
+{"question": "How do I switch all traffic to a new version and back quickly?", "doc": "kubernetes", "evidence": "single step"}
+{"question": "What scales pods up under heavy traffic?", "doc": "kubernetes", "evidence": "horizontal pod autoscaler"}
+{"question": "Why are reads slow after deleting lots of rows?", "doc": "cassandra", "evidence": "tombstones slow reads"}
+{"question": "How do I trade latency against strictness per request?", "doc": "cassandra", "evidence": "tunable consistency"}
